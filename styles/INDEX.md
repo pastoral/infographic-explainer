@@ -1,6 +1,6 @@
 # Style Index · 100+ YouTube 3D & Animation Styles and Developer 3D Launches
 
-> **132 deterministic templates across 8 categories**. Render **16:9 YouTube** and **9:16 Shorts** in pure code at **$0 AI generation cost**. Generated from `styles/*/style.json`.
+> **133 deterministic templates across 8 categories**. Render **16:9 YouTube** and **9:16 Shorts** in pure code at **$0 AI generation cost**. Generated from `styles/*/style.json`.
 
 ## 01 · Product & App Showcases (产品揭幕与独立开发)
 
@@ -74,6 +74,7 @@
 | 51 | [`lemmino-noir-dossier`](lemmino-noir-dossier/STYLE.md) | **Dark Minimalist Mystery Dossier**<br>极简暗黑悬案档案 | *The Landing at George Yard* | Historical investigations, Witness accounts | `docu_drone` | @LEMMiNO (5.8M) |
 | 52 | [`epichistory-3d-campaign`](epichistory-3d-campaign/STYLE.md) | **Atmospheric 3D Historical Campaign**<br>戏剧化三维历史战役 | *The Narrow Sea* | Ancient campaigns, Naval history | `docu_drone` | @EpichistoryTv |
 | 53 | [`macmave-3d-mystery`](macmave-3d-mystery/STYLE.md) | **Noir 3D Night Mystery Scene**<br>电影级暗夜三维悬疑场景 | *The Second Light* | Night searches, Eyewitness reconstructions | `docu_drone` | @MacMaveStudios (173K) |
+| 133 | [`suspension-film`](suspension-film/STYLE.md) | **Suspension Film**<br>悬念短片 | *The Same Key* | Cybersecurity and hidden threats, Faceless suspense explainers of 30-120 s | `docu_drone` | - |
 
 ## 05 · Business, Money & Global Maps (商业拆解、财富逻辑与全球地图)
 

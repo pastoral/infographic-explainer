@@ -8,7 +8,7 @@ You choose the style and approve the script. The agent builds, renders, reviews 
 |---|---|---|
 | ![Paper map style](docs/cards/vox-halftone.webp) | ![Dark 3D map style](docs/cards/spotlight-map-flyover.webp) | ![Evidence board style](docs/cards/magnates-corkboard.webp) |
 
-There are 132 ready styles. Browse them in [styles/INDEX.md](styles/INDEX.md).
+There are 133 ready styles. Browse them in [styles/INDEX.md](styles/INDEX.md).
 
 ## Start here
 
@@ -83,7 +83,7 @@ The agent suggests styles with contact sheets, shows you the script, and waits f
 | Folder | Contents |
 |---|---|
 | `skills/explainer-video/` | The skill, its references and helper scripts |
-| `styles/` | 132 styles, each with a spec and a working demo |
+| `styles/` | 133 styles, each with a spec and a working demo |
 | `core/` | Rendering, audio and quality-check engine |
 | `docs/` | Style previews, gallery and thumbnail assets |
 

@@ -2870,5 +2870,26 @@ globalThis.ThumbCases=[
   "proof": "proofs/132.jpg",
   "art": false,
   "time": "0:24"
+ },
+ {
+  "id": 133,
+  "no": "133",
+  "slug": "suspension-film",
+  "category": "纪录片",
+  "topic": "悬念短片",
+  "title": "The Same Key",
+  "evidence": "一整面墙的锁都关着，只有你的那把被同一个密码打开",
+  "layout": 1,
+  "hooks": [
+   "WHY DID YOURS OPEN?",
+   "ONE KEY. EVERY DOOR.",
+   "NOBODY GUESSED IT",
+   "ONLY ONE OPENED",
+   "THE SAME KEY?"
+  ],
+  "file": "covers/133-suspension-film.jpg",
+  "proof": "proofs/133.jpg",
+  "art": false,
+  "time": "0:27"
  }
 ];

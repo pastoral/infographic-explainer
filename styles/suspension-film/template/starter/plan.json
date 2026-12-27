@@ -1,0 +1,42 @@
+{
+  "title": "The Same Key",
+  "bpm": 80,
+  "beats": 36,
+  "fps": 30,
+  "aspect": "16:9",
+  "accent": "#ff3527",
+  "root": 38,
+  "shots": [
+    { "at": 0, "rig": "hero", "object": "lock", "redAt": null },
+    { "at": 4, "rig": "field", "object": "lock" },
+    { "at": 7, "black": true },
+    { "at": 10, "rig": "hero", "object": "key", "turn": [-1.1, -0.35] },
+    { "at": 14, "rig": "follow", "hopFrom": 1, "watchAt": 3, "nodes": [
+      { "object": "phone", "label": "You" }, { "object": "shop", "label": "A small shop" }, { "object": "server", "label": "Its customer list" } ], "watchNode": 2 },
+    { "at": 21, "rig": "collect", "object": "lock" },
+    { "at": 26, "rig": "reveal", "object": "lock", "openAt": 5 },
+    { "at": 35, "black": true }
+  ],
+  "lines": [
+    { "at": 0.5, "out": 3.9, "text": "You chose a strong password.", "width": 860 },
+    { "at": 4, "out": 6.9, "text": "Nobody has guessed it.", "width": 860 },
+    { "at": 8, "out": 9.9, "text": "*Nobody has to.*", "place": "mid" },
+    { "at": 10, "out": 13.8, "text": "The Same *Key*", "place": "title" },
+    { "at": 14.5, "out": 16.9, "text": "One small shop gets hacked.", "width": 860 },
+    { "at": 17, "out": 20.9, "text": "Your password *is in the pile.*", "hit": 19, "width": 700 },
+    { "at": 21, "out": 25.8, "text": "So they try it *everywhere.*", "hit": 23 },
+    { "at": 26.5, "out": 30, "text": "Most doors stay shut.", "width": 760 },
+    { "at": 32, "out": 34.9, "text": "*Yours opens.*", "width": 760 }
+  ],
+  "cards": [],
+  "music": [
+    { "from": 0, "to": 6.8, "feel": "clock" },
+    { "from": 10, "to": 14, "feel": "pulse" },
+    { "from": 14, "to": 21, "feel": "push" },
+    { "from": 21, "to": 26, "feel": "chase" },
+    { "from": 26, "to": 30.8, "feel": "stalk" }
+  ],
+  "hush": [],
+  "sfx": [],
+  "voice": []
+}

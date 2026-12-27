@@ -1,0 +1,35 @@
+:root{--ground:#0b0c0e;--ink:#efebe2;--dim:#b9bdbf;--red:ACCENT}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body,#root,#stage{width:WWpx;height:HHpx}
+html,body{overflow:hidden;background:var(--ground)}
+#root{position:relative;overflow:hidden;background:var(--ground);color:var(--ink);font-family:"IBM Plex Mono"}
+#stage{position:absolute;inset:0;z-index:1}
+.roll{position:absolute;inset:0;overflow:hidden;z-index:2}
+.roll video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#shade{position:absolute;inset:0;z-index:5;background:radial-gradient(ellipse at 50% 46%,#0000 48%,#000a 100%)}
+#foot{position:absolute;left:0;right:0;bottom:0;height:560px;z-index:5;background:radial-gradient(ellipse 1300px 520px at 24% 100%,#000c,#0000 100%)}
+.layer{position:absolute;inset:0;z-index:10}
+.say{position:absolute;left:120px;bottom:112px;width:1500px;font:400 138px/1.02 "League Gothic";letter-spacing:.005em;text-shadow:0 4px 40px #000c;text-wrap:balance}
+.say .w{display:inline-block}
+.say b,.red{font-weight:400;color:var(--red)}
+.mid{left:0;right:0;width:auto;bottom:auto;top:380px;text-align:center;font-size:300px}
+.title{bottom:auto;top:300px;font-size:268px;line-height:.88;text-transform:uppercase}
+.title .m{display:block;overflow:hidden}.title .w{display:block}
+.lab{position:absolute;left:0;top:0;z-index:10;font:500 34px/1 "IBM Plex Mono";white-space:nowrap;opacity:0}
+.card{position:absolute;left:120px;top:250px}
+.note{left:120px;top:110px;font:400 36px/1.45 "IBM Plex Mono";text-shadow:0 0 18px #000,0 0 18px #000}
+.quote{width:1240px;padding:58px 64px 50px;background:#0b0c0ef2;border-left:8px solid var(--red);font:500 50px/1.52 "IBM Plex Mono"}
+.quote mark{color:inherit;background:linear-gradient(#efebe2,#efebe2) 0 50%/0% 88% no-repeat}
+.card small{display:block;margin-top:34px;font:400 27px/1.45 "IBM Plex Mono";color:var(--dim)}
+.bars{width:870px;top:170px}.bars h3{font:500 34px/1.4 "IBM Plex Mono";margin-bottom:54px}
+.bars p{font:500 30px/1 "IBM Plex Mono";margin-bottom:16px;display:flex;justify-content:space-between}
+.bars .bar{height:74px;margin-bottom:44px;background:var(--ink);transform-origin:0 50%}.bars .hot .bar{background:var(--red)}
+.count{left:auto;right:120px;top:90px;text-align:right;text-shadow:0 0 50px #000}
+.count p{font:400 250px/1 "League Gothic"}.count small{margin-top:8px;font-size:30px;color:var(--ink)}
+.steps{top:300px;font:500 104px/1.25 "IBM Plex Mono";white-space:nowrap}
+.digits{top:92px;width:1690px;font:400 46px/57px "IBM Plex Mono";color:#d9d6ce;letter-spacing:.012em;word-break:break-all}.digits i{font-style:normal}
+#black{position:absolute;inset:0;background:#000;z-index:8;opacity:0}
+.tall #foot{height:900px;background:radial-gradient(ellipse 1100px 800px at 40% 100%,#000d,#0000 100%)}
+.tall .say{left:72px;bottom:300px;width:936px!important;font-size:136px}
+.tall .mid{left:72px;right:72px;bottom:auto;top:700px;font-size:240px}.tall .title{bottom:auto;top:1060px;font-size:250px}
+.tall .card{left:72px;top:1270px;max-width:936px}.tall .note,.tall .count,.tall .digits{top:220px}.tall .bars h3{margin-bottom:30px}.tall .bars .bar{height:56px;margin-bottom:28px}.tall .count{left:auto;right:72px}.tall .steps{font-size:84px}.tall .quote{font-size:42px;padding:44px}

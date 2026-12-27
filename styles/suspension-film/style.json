@@ -1,0 +1,21 @@
+{
+  "id": "suspension-film",
+  "station": "04-documentary",
+  "stationTitleEn": "Investigations, Scams & True Crime",
+  "stationTitleZh": "起底调查、塌房与真实悬案",
+  "order": 133,
+  "titleEn": "Suspension Film",
+  "titleZh": "悬念短片",
+  "taglineEn": "Dark steel, one red accent, and every cut, word and silence locked to an 80 bpm suspense score.",
+  "taglineZh": "暗色金属、唯一的红色，每次剪切、文字与静默都踩在 80 BPM 的悬疑配乐上。",
+  "palette": ["#0B0C0E", "#EFEBE2", "#A4A9AE", "#33373B", "#FF3527", "#D2A15A"],
+  "bgm": "docu_drone",
+  "bestForEn": ["Cybersecurity and hidden threats", "Faceless suspense explainers of 30-120 s", "Scams, surveillance and slow-burn risks"],
+  "bestForZh": ["网络安全与隐形威胁", "30-120 秒无出镜悬疑科普", "骗局、监控与慢性风险"],
+  "demoTitleEn": "The Same Key",
+  "demoTitleZh": "同一把钥匙",
+  "duration": 27,
+  "fps": 30,
+  "supports": ["16:9", "9:16"],
+  "tech": ["Three.js scene kit with six camera rigs", "Beat-based plan for cuts, text and sound", "HyperFrames project starter", "Score and effects synthesised from the plan"]
+}

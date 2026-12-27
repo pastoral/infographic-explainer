@@ -13,7 +13,7 @@ const groups=[
  ['12 22 54 124 127','隐藏联系','把信息收成一张关系网，只点亮最值得追踪的一条线。','Hidden connections','Build a network of details, then light just one connection worth following.'],
  ['13 16 44','数字冲击','提取一个让人意外的真实数字，再放一件能解释它的实物。','The telling number','Pair a surprising verified number with one physical object that explains it.'],
  ['14 20 84 99 120 122','漫画反转','左下放大一个小动作，右边画出意外反应。顶部用短句突出动作词。','Comic reversal','Enlarge a small action at lower left. Show the surprising reaction on the right. Emphasize a verb at the top.'],
- ['15 25 27 50 75 91 132','找线索','把答案藏在几个相似选项里，给一条看得见的线索，留给观众判断。','Spot the clue','Present a small set of plausible choices. Include one visible clue without revealing the answer.'],
+ ['15 25 27 50 75 91 132 133','找线索','把答案藏在几个相似选项里，给一条看得见的线索，留给观众判断。','Spot the clue','Present a small set of plausible choices. Include one visible clue without revealing the answer.'],
  ['18 42 51 78 123 126','证据特写','让一份物证占据前景，圈出会改变判断的细节，其余信息退到背景。','Evidence close-up','Place a tangible clue in front. Mark one detail that changes the interpretation and mute the rest.'],
  ['19 31 43 45 46 48 53 92 98 121','临界一刻','定格在结果发生前一瞬，用光线或视线把两个将要碰面的元素连起来。','On the brink','Freeze just before the outcome. Use light or eye direction to connect two elements about to meet.'],
  ['28 85 87 97 117','看见隐形过程','用一道光、一条轨迹或一次形变，显出平常看不见的变化。','Make it visible','Reveal a normally invisible event through a light ray, a trace or a physical distortion.'],
